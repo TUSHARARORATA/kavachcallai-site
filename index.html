@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kavach AI: warns you while a scam call is happening</title>
+<meta name="description" content="Kavach AI spots scam signals during a phone call on speaker, warns you in your language and alerts a family member.">
+<style>
+:root{--bg:#0c1222;--card:#141c31;--text:#eef1f8;--muted:#a9b3ca;--accent:#ffb020;--line:#26314d}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:0 20px 60px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:700}
+a{color:var(--accent)}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.12;margin:36px 0 16px;letter-spacing:-.02em}
+h2{font-size:1.4rem;margin:56px 0 16px}
+.lead{color:var(--muted);font-size:1.15rem;max-width:620px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+.btn{padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600;border:1px solid var(--accent)}
+.btn.main{background:var(--accent);color:#1a1200}
+img{max-width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card p{color:var(--muted)}
+.big{font-size:2rem;font-weight:800;color:var(--accent)}
+.note{color:var(--muted);font-size:.93rem;margin-top:12px}
+.shots{grid-template-columns:2.2fr 1fr;align-items:start}
+.shots img:last-child{max-height:340px;margin:auto}
+footer{border-top:1px solid var(--line);margin-top:60px;padding-top:20px;color:var(--muted);font-size:.93rem}
+@media(max-width:600px){.shots{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Kavach AI · कवच</span><a href="mailto:hello@kavachcallai.in">Contact</a></header>
+
+<h1>A warning while the scam call is still happening</h1>
+<p class="lead">Fake police, bank and courier callers keep people scared and alone until they pay. Put the call on speaker, and Kavach listens for the signs, warns you in your language and alerts a family member.</p>
+<div class="row">
+  <a class="btn main" href="https://kavach-ai-3ea7mvx7oq-el.a.run.app">Try the prototype</a>
+  <a class="btn" href="https://youtu.be/vGv8EKeIVxM">Watch the demo</a>
+</div>
+<img src="img/video-poster.jpg" alt="Kavach AI warning during a Hindi digital arrest scam call, with an alarm on a family member's phone">
+
+<h2>What it does</h2>
+<div class="grid">
+  <div class="card"><h3>Live warning</h3><p>Scores each sentence of the call and speaks a calm warning when the risk turns high.</p></div>
+  <div class="card"><h3>Family alarm</h3><p>A paired phone rings with the line that raised the alarm and what to do next.</p></div>
+  <div class="card"><h3>Screenshot check</h3><p>Reads a suspicious message, QR code or fake warrant and explains the trick.</p></div>
+  <div class="card"><h3>Complaint draft</h3><p>If money was lost, prepares a draft for the 1930 helpline for you to review.</p></div>
+</div>
+
+<h2>How it performed in our tests</h2>
+<div class="grid">
+  <div class="card"><div class="big">112 of 112</div><p>scam calls caught in a held-out set of 200 synthetic calls across 8 languages.</p></div>
+  <div class="card"><div class="big">3%</div><p>false alarms on the genuine calls in that set.</p></div>
+  <div class="card"><div class="big">100 calls</div><p>from a public English dataset written by others: all scams caught, no false alarms.</p></div>
+</div>
+<p class="note">These are tests on written and synthetic calls, not recordings from real victims. Real-call testing with consenting volunteers is still to be done. <a href="https://github.com/TUSHARARORATA/kavach-ai/blob/main/backend/eval/REPORT.md">Full evaluation report</a></p>
+
+<h2>See it</h2>
+<div class="grid shots">
+  <img src="img/screenshot-check.jpg" alt="Screenshot check flagging a fake CBI arrest warrant">
+  <img src="img/guardian-alarm.jpg" alt="Alarm screen on a family member's phone">
+</div>
+
+<h2>What comes next</h2>
+<div class="grid">
+  <div class="card"><h3>Grok evaluation</h3><p>We plan to test the Grok API for scam scoring on the same calls, comparing accuracy, speed and cost per call.</p></div>
+  <div class="card"><h3>Android call support</h3><p>Today it listens through the speakerphone. Closer integration with phone calls is planned.</p></div>
+  <div class="card"><h3>Real-world pilot</h3><p>Testing with families and, later, with bank or payment partners.</p></div>
+</div>
+
+<h2>Privacy</h2>
+<p class="lead">Your browser turns speech into text, and may use its maker's speech service to do so. Kavach's server receives the text, not the audio, and sends it to an AI model for scoring. No login or access to contacts is needed.</p>
+
+<footer>
+  <p>Kavach AI is an early prototype built by Tushar Arora in Bengaluru, India. It can be wrong, and it does not replace your bank or the 1930 cybercrime helpline.</p>
+  <p><a href="mailto:hello@kavachcallai.in">hello@kavachcallai.in</a> · <a href="https://github.com/TUSHARARORATA/kavach-ai">Source code</a></p>
+</footer>
+</main>
+</body>
+</html>
